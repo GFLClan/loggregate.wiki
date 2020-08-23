@@ -4,10 +4,44 @@ be combined using `and` and `or`. For example:
 ```
 steamid = "[U:1:1234]" or name = "Person"
 ```
-Will match log entries where the user's SteamID equals `[U:1:1234]` OR their name matches `Person`.
+Will match log entries where the user's SteamID equals `[U:1:1234]` or their name matches `Person`. You can
+also group parameters with parenthesis as needed, for example:
+```
+steamid = "[U:1:1234]" or (name = "Person" and type = "connected")
+```
+This will match entries where the users's SteamID equals `[U:1:1234]`, or their name matches `Person` and the
+log entry type equals `connected`
 Loggregate includes some helpers for searching, and more advanced searching can be done on any field
 that is saved in Elastic Search by using dot notation.
 
+### Common options
+Commonly used search options include
+
+- 
+  #### `message`
+  Performs full-text search on chat messages.
+  ##### Example
+  `message = "Hello"`
+- 
+  #### `line`
+  Performs full-text search on the entire log line.
+  ##### Example
+  `line = "VAC"`
+- 
+  #### `type`
+  Matches log entries by log type. Supported values are
+  - `chat`
+  - `connected`
+  - `map`
+  - `rcon`
+  - `vpn_detected`
+  ##### Example
+  `type = "chat"`
+- 
+  #### `map`
+  Matches map name when searching for map loads
+  ##### Example
+  `map = "cs_office"`
 ### Helpers
 The following helpers are applied automatically by loggregate.
 
@@ -25,4 +59,4 @@ The following helpers are applied automatically by loggregate.
   #### `name`
   Matches log by user's name, where applicable. Equivalent to `who.name`
   ##### Example
-  `name = "[U:1:1234]"`
+  `name = "Person"`
