@@ -14,6 +14,15 @@ log entry type equals `connected`
 Loggregate includes some helpers for searching, and more advanced searching can be done on any field
 that is saved in Elastic Search by using dot notation.
 
+### Operators
+The following operators are supported
+- `=` - Equals
+- `!=` - Not equals
+- `<` - Less than
+- `<=` - Less than or equal to
+- `>` - Greater than
+- `>=` - Greater than or equal to
+
 ### Common options
 Commonly used search options include
 
