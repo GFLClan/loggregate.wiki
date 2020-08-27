@@ -38,12 +38,13 @@ Commonly used search options include
   `line = "VAC"`
 - 
   #### `type`
-  Matches log entries by log type. Supported values are
+  Matches log entries by log type. Default types are
   - `chat`
   - `connected`
   - `map`
   - `rcon`
   - `vpn_detected`
+  Additional types can be defined dynamically by message parsers.
   ##### Example
   `type = "chat"`
 - 
@@ -53,7 +54,6 @@ Commonly used search options include
   `map = "cs_office"`
 ### Helpers
 The following helpers are applied automatically by loggregate.
-
 - 
   #### `server`
   Matches log entries to a specific server, by name.
