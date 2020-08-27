@@ -38,13 +38,13 @@ Commonly used search options include
   `line = "VAC"`
 - 
   #### `type`
-  Matches log entries by log type. Default types are
+  Matches log entries by log type. Default types are below, however
+  additional types can be defined dynamically by message parsers.
   - `chat`
   - `connected`
   - `map`
   - `rcon`
   - `vpn_detected`
-  Additional types can be defined dynamically by message parsers.
   ##### Example
   `type = "chat"`
 - 
