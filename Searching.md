@@ -58,14 +58,17 @@ The following helpers are applied automatically by loggregate.
   #### `server`
   Matches log entries to a specific server, by name.
   ##### Example
+
   `server = "office_dm"`
 - 
   #### `steamid`
   Matches log by user's SteamID, where applicable. Equivalent to `who.steamid`
   ##### Example
+
   `steamid = "[U:1:1234]"`
 - 
   #### `name`
   Matches log by user's name, where applicable. Equivalent to `who.name`
   ##### Example
+
   `name = "Person"`
